@@ -511,7 +511,7 @@
         <span class="notice-icon">📢</span>
         <div class="notice-body">
           <span class="notice-label">공지</span>
-          <strong>12월 20일</strong> 썬데이 예측은 <strong>12월 11일</strong>에 업데이트될 예정입니다.
+          <strong>12월 27일</strong> 썬데이 예측은 <strong>12월 18일</strong>에 업데이트될 예정입니다.
         </div>
       </div>
 
@@ -673,20 +673,30 @@ createApp({
     const modelOpen = ref(false);
 
     // 👇 예측 날짜 수정 가능 영역
-    const nextStarForceDate = ref('2026.12.13');
-    const nextMiracleDayDate = ref('2027.01.10');
+    const nextStarForceDate = ref('2027.01.17');
+    const nextMiracleDayDate = ref('2027.01.31');
 
     const predictions = ref([
 
-      { rank: 1, probability: '55.6%', benefit: '트레져 헌터 경험치 3배, 트레져 헌터 등장 확률 2배', note: '5주 경과' },
-      { rank: 2, probability: '52.5%', benefit: '샤이닝 스타포스', note: '6주 경과' },
-      { rank: 3, probability: '49.9%', benefit: "몬스터 파크 클리어 경험치 추가 250%", note: '5주 경과' },
-      { rank: 4, probability: '46.7%', benefit: "[HEXA 스탯] 메인 스탯이 5레벨 이상일 때, 메인 스탯의 강화 확률 20% 증가", note: '7주 경과' },
-      { rank: 5, probability: '14.3%', benefit: "주문의 흔적 강화 비용 50% 할인", note: '2주 경과' },
+      { rank: 1, probability: '49.8%', benefit: '[HEXA 스탯] 메인 스탯이 5레벨 이상일 때, 메인 스탯의 강화 확률 20% 증가', note: '8주 경과' },
+      { rank: 2, probability: '30.6%', benefit: '주문의 흔적 강화 비용 50% 할인', note: '3주 경과' },
+      { rank: 3, probability: '28.0%', benefit: "몬스터 파크 클리어 경험치 추가 250%", note: '1주 경과' },
+      { rank: 4, probability: '24.2%', benefit: "룬 기본 지속시간 50% 증가, 룬 경험치 버프 효과 +100%, 콤보킬 경험치 획득량 +300%", note: '2주 경과' },
+      { rank: 5, probability: '22.8%', benefit: "사냥을 통해 획득할 수 있는 솔 에르다 2배로 증가", note: '3주 경과' },
 
     ]);
 
     const recentSundays = ref([
+      {
+        date: '12월 13일',
+        hit: true,
+        hitRank: 1,
+        benefit1: "트레져 헌터 경험치 3배, 트레져 헌터 등장 확률 2배, ",
+        extraHitRank: 2,
+        benefit2: "샤이닝 스타포스, ",
+        extraHitRank2: 3,
+        benefit3: "몬스터 파크 클리어 경험치 추가 250%, 미라클 타임"
+      },
       {
         date: '12월 6일',
         hit: true,
