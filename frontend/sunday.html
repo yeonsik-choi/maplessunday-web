@@ -511,7 +511,7 @@
         <span class="notice-icon">📢</span>
         <div class="notice-body">
           <span class="notice-label">공지</span>
-          <strong>12월 27일</strong> 썬데이 예측은 <strong>12월 18일</strong>에 업데이트될 예정입니다.
+          <strong>1월 3일</strong> 썬데이 예측은 <strong>12월 25일</strong>에 업데이트될 예정입니다.
         </div>
       </div>
 
@@ -678,15 +678,23 @@ createApp({
 
     const predictions = ref([
 
-      { rank: 1, probability: '49.8%', benefit: '[HEXA 스탯] 메인 스탯이 5레벨 이상일 때, 메인 스탯의 강화 확률 20% 증가', note: '8주 경과' },
-      { rank: 2, probability: '30.6%', benefit: '주문의 흔적 강화 비용 50% 할인', note: '3주 경과' },
-      { rank: 3, probability: '28.0%', benefit: "몬스터 파크 클리어 경험치 추가 250%", note: '1주 경과' },
-      { rank: 4, probability: '24.2%', benefit: "룬 기본 지속시간 50% 증가, 룬 경험치 버프 효과 +100%, 콤보킬 경험치 획득량 +300%", note: '2주 경과' },
-      { rank: 5, probability: '22.8%', benefit: "사냥을 통해 획득할 수 있는 솔 에르다 2배로 증가", note: '3주 경과' },
+      { rank: 1, probability: '47.2%', benefit: '몬스터 파크 클리어 경험치 추가 250%', note: '2주 경과' },
+      { rank: 2, probability: '45.7%', benefit: '[HEXA 스탯] 메인 스탯이 5레벨 이상일 때, 메인 스탯의 강화 확률 20% 증가', note: '9주 경과' },
+      { rank: 3, probability: '42.9%', benefit: "주문의 흔적 강화 비용 50% 할인", note: '4주 경과' },
+      { rank: 4, probability: '39.8%', benefit: "어빌리티 재설정 비용 50% 할인", note: '2주 경과' },
+      { rank: 5, probability: '33.9%', benefit: "트레져 헌터 경험치 3배, 트레져 헌터 등장 확률 2배", note: '3주 경과' },
 
     ]);
 
     const recentSundays = ref([
+      {
+        date: '12월 20일',
+        hit: true,
+        hitRank: 4,
+        benefit1: "룬 기본 지속시간 50% 증가, 룬 경험치 버프 효과 +100%, 콤보킬 경험치 획득량 +300%, ",
+        extraHitRank: 5,
+        benefit2: "사냥을 통해 획득할 수 있는 솔 에르다 2배로 증가, 트레져 헌터 경험치 3배, 트레져 헌터 등장 확률 2배"
+      },
       {
         date: '12월 13일',
         hit: true,
@@ -716,18 +724,6 @@ createApp({
       {
         date: '11월 22일',
         benefit: "미라클 타임",
-        hit: true,
-        hitRank: 2
-      },
-      {
-        date: '11월 15일',
-        benefit: "어빌리티 재설정 비용 50% 할인, 주문의 흔적 강화 비용 50% 할인, 몬스터 컬렉션 신규 몬스터 등록 확률 추가 100%, 몬스터 컬렉션 '의문의 모몽' 3개 지급, 사냥 시 소환되는 엘리트 몬스터 수 증가(1마리→3마리)",
-        hit: true,
-        hitRank: 2
-      },
-      {
-        date: '11월 8일',
-        benefit: "몬스터 파크 클리어 경험치 추가 250%, 트레져 헌터 경험치 3배, 트레져 헌터 등장 확률 2배",
         hit: true,
         hitRank: 2
       }
