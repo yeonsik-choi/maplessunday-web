@@ -511,7 +511,7 @@
         <span class="notice-icon">📢</span>
         <div class="notice-body">
           <span class="notice-label">공지</span>
-          <strong>1월 3일</strong> 썬데이 예측은 <strong>12월 25일</strong>에 업데이트될 예정입니다.
+          <strong>1월 10일</strong> 썬데이 예측은 <strong>1월 1일</strong>에 업데이트될 예정입니다.
         </div>
       </div>
 
@@ -615,7 +615,7 @@
               <td style="text-align: center;"><span class="date-badge">{{ item.date }}</span></td>
               <td class="col-benefit" style="font-weight: 500 !important;">
                 <span v-if="item.hit" class="hit-chip" :class="'hit-chip-rank-' + item.hitRank">{{ item.hitRank }}위 예측 적중</span>
-                <template v-if="item.benefit1">{{ item.benefit1 }}<span class="hit-chip" :class="'hit-chip-rank-' + item.extraHitRank">{{ item.extraHitRank }}위 예측 적중</span>{{ item.benefit2 }}<template v-if="item.extraHitRank2"><span class="hit-chip" :class="'hit-chip-rank-' + item.extraHitRank2">{{ item.extraHitRank2 }}위 예측 적중</span>{{ item.benefit3 }}<template v-if="item.extraHitRank3"><span class="hit-chip" :class="'hit-chip-rank-' + item.extraHitRank3">{{ item.extraHitRank3 }}위 예측 적중</span>{{ item.benefit4 }}</template></template></template>
+                <template v-if="item.benefit1">{{ item.benefit1 }}<span class="hit-chip" :class="'hit-chip-rank-' + item.extraHitRank">{{ item.extraHitRank }}위 예측 적중</span>{{ item.benefit2 }}<template v-if="item.extraHitRank2"><span class="hit-chip" :class="'hit-chip-rank-' + item.extraHitRank2">{{ item.extraHitRank2 }}위 예측 적중</span>{{ item.benefit3 }}<template v-if="item.extraHitRank3"><span class="hit-chip" :class="'hit-chip-rank-' + item.extraHitRank3">{{ item.extraHitRank3 }}위 예측 적중</span>{{ item.benefit4 }}<template v-if="item.extraHitRank4"><span class="hit-chip" :class="'hit-chip-rank-' + item.extraHitRank4">{{ item.extraHitRank4 }}위 예측 적중</span>{{ item.benefit5 }}</template></template></template></template>
                 <template v-else>{{ item.benefit }}</template>
               </td>
             </tr>
@@ -678,15 +678,29 @@ createApp({
 
     const predictions = ref([
 
-      { rank: 1, probability: '47.2%', benefit: '몬스터 파크 클리어 경험치 추가 250%', note: '2주 경과' },
-      { rank: 2, probability: '45.7%', benefit: '[HEXA 스탯] 메인 스탯이 5레벨 이상일 때, 메인 스탯의 강화 확률 20% 증가', note: '9주 경과' },
-      { rank: 3, probability: '42.9%', benefit: "주문의 흔적 강화 비용 50% 할인", note: '4주 경과' },
-      { rank: 4, probability: '39.8%', benefit: "어빌리티 재설정 비용 50% 할인", note: '2주 경과' },
-      { rank: 5, probability: '33.9%', benefit: "트레져 헌터 경험치 3배, 트레져 헌터 등장 확률 2배", note: '3주 경과' },
+      { rank: 1, probability: '38.2%', benefit: '트레져 헌터 경험치 3배, 트레져 헌터 등장 확률 2배', note: '1주 경과' },
+      { rank: 2, probability: '27.8%', benefit: '몬스터 파크 클리어 경험치 추가 250%', note: '1주 경과' },
+      { rank: 3, probability: '27.7%', benefit: "미라클 타임", note: '3주 경과' },
+      { rank: 4, probability: '27.6%', benefit: "룬 기본 지속시간 50% 증가, 룬 경험치 버프 효과 +100%, 콤보킬 경험치 획득량 +300%", note: '2주 경과' },
+      { rank: 5, probability: '12.0%', benefit: "샤이닝 스타포스", note: '3주 경과' },
 
     ]);
 
     const recentSundays = ref([
+      {
+        date: '12월 27일',
+        hit: true,
+        hitRank: 1,
+        benefit1: "몬스터 파크 클리어 경험치 추가 250%, ",
+        extraHitRank: 2,
+        benefit2: "[HEXA 스탯] 메인 스탯이 5레벨 이상일 때, 메인 스탯의 강화 확률 20% 증가, ",
+        extraHitRank2: 3,
+        benefit3: "주문의 흔적 강화 비용 50% 할인, ",
+        extraHitRank3: 4,
+        benefit4: "어빌리티 재설정 비용 50% 할인, ",
+        extraHitRank4: 5,
+        benefit5: "트레져 헌터 경험치 3배, 10성 이하에서 스타포스 강화 성공 시 1+1 강화, 21성 이하에서 스타포스 강화 시 파괴 확률 30% 감소, 몬스터 컬렉션 신규 몬스터 등록 확률 추가 100%, 몬스터 컬렉션 '의문의 모몽' 3개 지급, 사냥 시 소환되는 엘리트 몬스터 수 증가(1마리→3마리)"
+      },
       {
         date: '12월 20일',
         hit: true,
@@ -720,12 +734,6 @@ createApp({
         benefit: "사냥을 통해 획득할 수 있는 솔 에르다 2배로 증가, 21성 이하에서 스타포스 강화 시 파괴 확률 30% 감소, 주문의 흔적 강화 비용 50% 할인",
         hit: true,
         hitRank: 4
-      },
-      {
-        date: '11월 22일',
-        benefit: "미라클 타임",
-        hit: true,
-        hitRank: 2
       }
     ]);
 
