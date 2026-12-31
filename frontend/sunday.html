@@ -511,7 +511,7 @@
         <span class="notice-icon">📢</span>
         <div class="notice-body">
           <span class="notice-label">공지</span>
-          <strong>1월 10일</strong> 썬데이 예측은 <strong>1월 1일</strong>에 업데이트될 예정입니다.
+          <strong>1월 17일</strong> 썬데이 예측은 <strong>1월 8일</strong>에 업데이트될 예정입니다.
         </div>
       </div>
 
@@ -678,15 +678,21 @@ createApp({
 
     const predictions = ref([
 
-      { rank: 1, probability: '38.2%', benefit: '트레져 헌터 경험치 3배, 트레져 헌터 등장 확률 2배', note: '1주 경과' },
-      { rank: 2, probability: '27.8%', benefit: '몬스터 파크 클리어 경험치 추가 250%', note: '1주 경과' },
-      { rank: 3, probability: '27.7%', benefit: "미라클 타임", note: '3주 경과' },
-      { rank: 4, probability: '27.6%', benefit: "룬 기본 지속시간 50% 증가, 룬 경험치 버프 효과 +100%, 콤보킬 경험치 획득량 +300%", note: '2주 경과' },
-      { rank: 5, probability: '12.0%', benefit: "샤이닝 스타포스", note: '3주 경과' },
+      { rank: 1, probability: '48.1%', benefit: '몬스터 파크 클리어 경험치 추가 250%', note: '2주 경과' },
+      { rank: 2, probability: '46.2%', benefit: '룬 기본 지속시간 50% 증가, 룬 경험치 버프 효과 +100%, 콤보킬 경험치 획득량 +300%', note: '3주 경과' },
+      { rank: 3, probability: '40.2%', benefit: '트레져 헌터 경험치 3배, 트레져 헌터 등장 확률 2배', note: '2주 경과' },
+      { rank: 4, probability: '28.9%', benefit: '미라클 타임', note: '1주 경과' },
+      { rank: 5, probability: '27.6%', benefit: '사냥을 통해 획득할 수 있는 솔 에르다 2배로 증가', note: '3주 경과' },
 
     ]);
 
     const recentSundays = ref([
+      {
+        date: '1월 3일',
+        benefit: "미라클 타임",
+        hit: true,
+        hitRank: 3
+      },
       {
         date: '12월 27일',
         hit: true,
@@ -728,12 +734,6 @@ createApp({
         benefit2: "룬 기본 지속시간 50% 증가, 룬 경험치 버프 효과 +100%, 콤보킬 경험치 획득량 +300%, ",
         extraHitRank2: 5,
         benefit3: "어빌리티 재설정 비용 50% 할인"
-      },
-      {
-        date: '11월 29일',
-        benefit: "사냥을 통해 획득할 수 있는 솔 에르다 2배로 증가, 21성 이하에서 스타포스 강화 시 파괴 확률 30% 감소, 주문의 흔적 강화 비용 50% 할인",
-        hit: true,
-        hitRank: 4
       }
     ]);
 
